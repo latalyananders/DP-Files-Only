@@ -1,0 +1,12 @@
+{
+  "$type": "DT.VirtualFolder, DT_Core",
+  "Type": "Systems",
+  "FolderId": "dd01a715-5726-4817-8bec-488595d05c23",
+  "EntityId": "ddf4bf04-67a5-433d-b2ca-08bde07c3718",
+  "ClusterId": "dd01a715-5726-4817-8bec-488595d05c23",
+  "Name": "Внешние системы",
+  "Version": 1,
+  "FieldsFromGlobalBusiness": {
+    "$type": "System.Collections.Generic.Dictionary`2[[System.String, System.Private.CoreLib],[System.String, System.Private.CoreLib]], System.Private.CoreLib"
+  }
+}

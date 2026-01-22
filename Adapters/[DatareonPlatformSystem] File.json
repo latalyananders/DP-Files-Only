@@ -1,0 +1,26 @@
+{
+  "$type": "DT.ClusterConfiguration.DtSystem, DT_Core",
+  "Config": {
+    "$type": "DT.ConfigurationRepository.Configuration.Adapter.FileSystemConfig, DT_ConfigurationRepository",
+    "ConnectorType": "File",
+    "FileShareReadWrite": false,
+    "ReadInterval": 1000,
+    "InputDirectory": "C:\\Test\\in",
+    "IsDeleteFiles": true,
+    "OutputDirectory": "",
+    "FileNamePattern": "",
+    "CheckLastWriteTime": false,
+    "HandlersList": []
+  },
+  "IsActive": true,
+  "FolderId": "ddf4bf04-67a5-433d-b2ca-08bde07c3718",
+  "EntityId": "06cb37e7-2f3b-4970-a101-47d54e7339a9",
+  "ClusterId": "dd01a715-5726-4817-8bec-488595d05c23",
+  "Name": "File",
+  "Description": "File",
+  "Version": 1,
+  "TagsCollection": [],
+  "FieldsFromGlobalBusiness": {
+    "$type": "System.Collections.Generic.Dictionary`2[[System.String, System.Private.CoreLib],[System.String, System.Private.CoreLib]], System.Private.CoreLib"
+  }
+}

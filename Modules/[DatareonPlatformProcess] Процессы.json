@@ -1,0 +1,16 @@
+{
+  "$type": "DT.ClusterConfiguration.NodeModule, DT_Core",
+  "Config": {
+    "$type": "DT.ConfigurationRepository.Configuration.ModuleConfiguration.ProcessesConfig, DT_ConfigurationRepository"
+  },
+  "IsActive": true,
+  "FolderId": "c8772c07-d44d-446d-a730-26ff01bf108e",
+  "EntityId": "57574f1d-31fe-48d6-9949-56d76d246bf3",
+  "ClusterId": "dd01a715-5726-4817-8bec-488595d05c23",
+  "Name": "Процессы",
+  "Description": "Сервис обработки процессов",
+  "Version": 1,
+  "FieldsFromGlobalBusiness": {
+    "$type": "System.Collections.Generic.Dictionary`2[[System.String, System.Private.CoreLib],[System.String, System.Private.CoreLib]], System.Private.CoreLib"
+  }
+}

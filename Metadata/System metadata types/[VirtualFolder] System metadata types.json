@@ -1,0 +1,12 @@
+{
+  "$type": "DT.VirtualFolder, DT_Core",
+  "Type": "SystemsMetadataTypes",
+  "FolderId": "a8974a3c-fd7f-4fb5-b120-e1a6f15ebc2c",
+  "EntityId": "33f32ba2-792a-461e-b288-846899921eea",
+  "ClusterId": "dd01a715-5726-4817-8bec-488595d05c23",
+  "Name": "Внешние типы данных",
+  "Version": 1,
+  "FieldsFromGlobalBusiness": {
+    "$type": "System.Collections.Generic.Dictionary`2[[System.String, System.Private.CoreLib],[System.String, System.Private.CoreLib]], System.Private.CoreLib"
+  }
+}

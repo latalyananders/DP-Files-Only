@@ -1,0 +1,12 @@
+{
+  "$type": "DT.VirtualFolder, DT_Core",
+  "Type": "GlobalConstants",
+  "FolderId": "a8974a3c-fd7f-4fb5-b120-e1a6f15ebc2c",
+  "EntityId": "6e5513e6-1a36-423e-8ef0-4a32cc64251f",
+  "ClusterId": "dd01a715-5726-4817-8bec-488595d05c23",
+  "Name": "Глобальные константы",
+  "Version": 1,
+  "FieldsFromGlobalBusiness": {
+    "$type": "System.Collections.Generic.Dictionary`2[[System.String, System.Private.CoreLib],[System.String, System.Private.CoreLib]], System.Private.CoreLib"
+  }
+}

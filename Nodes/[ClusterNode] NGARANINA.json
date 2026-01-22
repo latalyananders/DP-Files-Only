@@ -1,0 +1,40 @@
+{
+  "$type": "DT.ClusterConfiguration.ClusterNode, DT_Core",
+  "IsCoordinator": false,
+  "HasControlCenter": true,
+  "Address": "127.0.0.1",
+  "Port": 7290,
+  "ControlCenterPort": 7200,
+  "ServiceKey": "00000000-0000-0000-0000-000000000000",
+  "ReplicateTo": [],
+  "AllocationsGlobal": {
+    "$type": "DT.ClusterConfiguration.Allocation.AllocationConfig, DT_Core",
+    "Systems": [],
+    "Modules": []
+  },
+  "AllocationsLocal": {
+    "$type": "DT.ClusterConfiguration.Allocation.AllocationConfig, DT_Core",
+    "Systems": [],
+    "Modules": []
+  },
+  "AllocationsEffective": {
+    "$type": "DT.ClusterConfiguration.Allocation.AllocationConfig, DT_Core",
+    "Systems": [],
+    "Modules": []
+  },
+  "IsBroken": false,
+  "BrokenReason": "None",
+  "IsActive": true,
+  "FolderId": "fbb88d13-7733-4fee-b5f4-52ddd5c57d52",
+  "NodeResolveList": [],
+  "MaxThreads": 0,
+  "MinThreads": 0,
+  "EntityId": "07975d6c-7758-44f4-927a-4bef327cc915",
+  "ClusterId": "dd01a715-5726-4817-8bec-488595d05c23",
+  "Name": "NGARANINA",
+  "Description": "NGARANINA",
+  "Version": 1,
+  "FieldsFromGlobalBusiness": {
+    "$type": "System.Collections.Generic.Dictionary`2[[System.String, System.Private.CoreLib],[System.String, System.Private.CoreLib]], System.Private.CoreLib"
+  }
+}

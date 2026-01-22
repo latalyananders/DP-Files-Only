@@ -1,0 +1,12 @@
+{
+  "$type": "DT.VirtualFolder, DT_Core",
+  "Type": "Handlers",
+  "FolderId": "a8974a3c-fd7f-4fb5-b120-e1a6f15ebc2c",
+  "EntityId": "409d329e-8f44-4e1d-b40a-fd5128a74951",
+  "ClusterId": "dd01a715-5726-4817-8bec-488595d05c23",
+  "Name": "Обработчики",
+  "Version": 1,
+  "FieldsFromGlobalBusiness": {
+    "$type": "System.Collections.Generic.Dictionary`2[[System.String, System.Private.CoreLib],[System.String, System.Private.CoreLib]], System.Private.CoreLib"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$type": "DT.Folder, DT_Core",
+  "FolderId": "28931b41-3206-4977-8559-5b2033f8161e",
+  "ChildrenType": "Processes",
+  "EntityId": "e4500f41-1754-4318-b590-316f18fc3101",
+  "ClusterId": "dd01a715-5726-4817-8bec-488595d05c23",
+  "Name": "Процессы",
+  "Description": "Процессы",
+  "Version": 1,
+  "FieldsFromGlobalBusiness": {
+    "$type": "System.Collections.Generic.Dictionary`2[[System.String, System.Private.CoreLib],[System.String, System.Private.CoreLib]], System.Private.CoreLib"
+  }
+}

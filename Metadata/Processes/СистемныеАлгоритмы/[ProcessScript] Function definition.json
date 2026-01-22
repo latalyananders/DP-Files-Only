@@ -1,0 +1,14 @@
+{
+  "$type": "DT.MdmMetadata.BusinessProcesses.ProcessScript, DT_Core",
+  "ScriptType": "Qualifier",
+  "Variables": [],
+  "Values": [],
+  "FolderId": "104c2579-e0e4-407f-aa47-a2e48ab330a6",
+  "EntityId": "c9a67efc-54f5-4899-a1f1-4a8f894d0db8",
+  "ClusterId": "dd01a715-5726-4817-8bec-488595d05c23",
+  "Name": "СкриптВыбораСхемыОбработки",
+  "Version": 1,
+  "FieldsFromGlobalBusiness": {
+    "$type": "System.Collections.Generic.Dictionary`2[[System.String, System.Private.CoreLib],[System.String, System.Private.CoreLib]], System.Private.CoreLib"
+  }
+}

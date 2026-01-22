@@ -1,0 +1,12 @@
+{
+  "$type": "DT.VirtualFolder, DT_Core",
+  "Type": "ObjectConfigs",
+  "FolderId": "a8974a3c-fd7f-4fb5-b120-e1a6f15ebc2c",
+  "EntityId": "cfc0074b-4c3c-4809-a29b-65c444a14c75",
+  "ClusterId": "dd01a715-5726-4817-8bec-488595d05c23",
+  "Name": "Конфигурация объекта",
+  "Version": 1,
+  "FieldsFromGlobalBusiness": {
+    "$type": "System.Collections.Generic.Dictionary`2[[System.String, System.Private.CoreLib],[System.String, System.Private.CoreLib]], System.Private.CoreLib"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$type": "DT.MdmMetadata.BusinessProcesses.ProcessScript, DT_Core",
+  "ScriptType": "InTransform",
+  "Variables": [],
+  "Values": [],
+  "FolderId": "104c2579-e0e4-407f-aa47-a2e48ab330a6",
+  "EntityId": "a0cada35-70fc-4d09-8459-5ee2ed179594",
+  "ClusterId": "dd01a715-5726-4817-8bec-488595d05c23",
+  "Name": "СкриптВходящейТрансформации",
+  "Version": 1,
+  "FieldsFromGlobalBusiness": {
+    "$type": "System.Collections.Generic.Dictionary`2[[System.String, System.Private.CoreLib],[System.String, System.Private.CoreLib]], System.Private.CoreLib"
+  }
+}

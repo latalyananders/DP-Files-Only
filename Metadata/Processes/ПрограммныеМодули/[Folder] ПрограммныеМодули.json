@@ -1,0 +1,13 @@
+{
+  "$type": "DT.Folder, DT_Core",
+  "FolderId": "28931b41-3206-4977-8559-5b2033f8161e",
+  "ChildrenType": "Processes",
+  "EntityId": "a8bf0a22-8bb3-4a69-aae2-0000f61c3d7c",
+  "ClusterId": "dd01a715-5726-4817-8bec-488595d05c23",
+  "Name": "ПрограммныеМодули",
+  "Description": "Программные модули",
+  "Version": 1,
+  "FieldsFromGlobalBusiness": {
+    "$type": "System.Collections.Generic.Dictionary`2[[System.String, System.Private.CoreLib],[System.String, System.Private.CoreLib]], System.Private.CoreLib"
+  }
+}
